@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-11-30 09:57:47 UTC",
+    "actualizado": "2026-11-30 23:17:06 UTC",
     "estado_actual": "Trabajo Pagado",
     "historial": [
         {
@@ -121,7 +121,7 @@
         },
         {
             "numero": "#14",
-            "usuario": "10 meses",
+            "usuario": "11 meses",
             "fecha": "19 Enero 2026 04:31 PM",
             "cambios": [
                 "Estado cambiado de Trabajo Enviado al Asesor a Anteproyecto Aceptado",
